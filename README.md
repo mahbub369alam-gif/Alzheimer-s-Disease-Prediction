@@ -14,10 +14,13 @@ A deep learning model for predicting Alzheimer's disease stages from brain MRI i
 - [Results](#results)
 - [Project Structure](#project-structure)
 - [Requirements](#requirements)
+- [Configuration](#configuration)
 - [Contributing](#contributing)
 - [License](#license)
+- [Acknowledgments](#acknowledgments)
+- [Contact](#contact)
 
-## 🎯 Overview
+## 🎯 Overview {#overview}
 
 This project implements a multi-class classification model to predict Alzheimer's disease stages from brain MRI images. The model classifies images into four categories:
 
@@ -28,7 +31,7 @@ This project implements a multi-class classification model to predict Alzheimer'
 
 The final model uses VGG16 transfer learning and achieves **93.09% test accuracy**.
 
-## ✨ Features
+## ✨ Features {#features}
 
 - Transfer learning with pre-trained models (VGG16, ResNet50, MobileNetV2)
 - Image preprocessing and normalization
@@ -36,7 +39,7 @@ The final model uses VGG16 transfer learning and achieves **93.09% test accuracy
 - Model evaluation and prediction pipeline
 - Support for single image inference
 
-## 📊 Dataset
+## 📊 Dataset {#dataset}
 
 The dataset contains brain MRI images organized into four classes. The images are preprocessed to 160x160 pixels and normalized to [0, 1] range.
 
@@ -76,7 +79,7 @@ dataset/
 - **Image Size**: 160x160x3 (RGB)
 - **Classes**: 4
 
-## 🏗️ Model Architecture
+## 🏗️ Model Architecture {#model-architecture}
 
 ### VGG16 (Final Model)
 
@@ -100,7 +103,7 @@ The final model uses VGG16 as the base architecture with the following configura
 - **MobileNetV2**: Lightweight model for faster inference
 - **ResNet50**: Residual network architecture
 
-## 🚀 Installation
+## 🚀 Installation {#installation}
 
 ### Prerequisites
 
@@ -145,7 +148,7 @@ pip install scikit-learn
 pip install jupyter
 ```
 
-## 💻 Usage
+## 💻 Usage {#usage}
 
 ### Loading the Pre-trained Model
 
@@ -205,7 +208,7 @@ else:
     print(f"⚠️ Low confidence prediction: {confidence*100:.2f}%")
 ```
 
-## 🎓 Training
+## 🎓 Training {#training}
 
 ### Step 1: Prepare Dataset
 
@@ -257,7 +260,7 @@ model.save("vgg16_final_model.h5")
 print("✅ Model saved successfully!")
 ```
 
-## 📈 Results
+## 📈 Results {#results}
 
 ### VGG16 Model Performance
 
@@ -274,7 +277,7 @@ The model shows excellent performance with:
 - Stable learning curve
 - Low overfitting
 
-## 📁 Project Structure
+## 📁 Project Structure {#project-structure}
 
 ```
 Alzheimer-s-Disease-Prediction/
@@ -292,7 +295,7 @@ Alzheimer-s-Disease-Prediction/
     └── test/
 ```
 
-## 📦 Requirements
+## 📦 Requirements {#requirements}
 
 ### Core Dependencies
 
@@ -311,7 +314,7 @@ Alzheimer-s-Disease-Prediction/
 - **GPU**: Optional but recommended (CUDA-compatible GPU for faster training)
 - **Storage**: ~2GB for dataset and model files
 
-## 🔧 Configuration
+## 🔧 Configuration {#configuration}
 
 ### Model Parameters
 
@@ -342,7 +345,7 @@ datagen = ImageDataGenerator(
 )
 ```
 
-## 🤝 Contributing
+## 🤝 Contributing {#contributing}
 
 Contributions are welcome! Please feel free to submit a Pull Request. For major changes, please open an issue first to discuss what you would like to change.
 
@@ -352,17 +355,17 @@ Contributions are welcome! Please feel free to submit a Pull Request. For major 
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 📝 License
+## 📝 License {#license}
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-## 🙏 Acknowledgments
+## 🙏 Acknowledgments {#acknowledgments}
 
 - Dataset: Alzheimer's Disease MRI images
 - Pre-trained Models: ImageNet weights from Keras Applications
 - Libraries: TensorFlow, OpenCV, and the open-source community
 
-## 📧 Contact
+## 📧 Contact {#contact}
 
 For questions or suggestions, please open an issue on GitHub.
 
